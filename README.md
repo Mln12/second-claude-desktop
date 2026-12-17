@@ -1,2 +1,3 @@
-# second-claude-desktop
-A Second Claude Desktop, to run 2 different accounts next to each other on the same device
+# A Second Claude Desktop
+
+Made for Claude, made by Claude.
